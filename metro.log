@@ -1,0 +1,118 @@
+
+> textilflow-mobile@0.0.1 start
+> react-native start
+
+
+Welcome to React Native v0.86
+Starting dev server on http://localhost:8081
+
+
+                        ▒▒▓▓▓▓▒▒
+                     ▒▓▓▓▒▒░░▒▒▓▓▓▒
+                  ▒▓▓▓▓░░░▒▒▒▒░░░▓▓▓▓▒
+                 ▓▓▒▒▒▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▓▓
+                 ▓▓░░░░░▒▓▓▓▓▓▓▒░░░░░▓▓
+                 ▓▓░░▓▓▒░░░▒▒░░░▒▓▒░░▓▓
+                 ▓▓░░▓▓▓▓▓▒▒▒▒▓▓▓▓▒░░▓▓
+                 ▓▓░░▓▓▓▓▓▓▓▓▓▓▓▓▓▒░░▓▓
+                 ▓▓▒░░▒▒▓▓▓▓▓▓▓▓▒░░░▒▓▓
+                  ▒▓▓▓▒░░░▒▓▓▒░░░▒▓▓▓▒
+                     ▒▓▓▓▒░░░░▒▓▓▓▒
+                        ▒▒▓▓▓▓▒▒
+
+
+                Welcome to Metro v0.84.4
+              Fast - Scalable - Integrated
+
+
+ INFO  Dev server ready. Press Ctrl+C to exit.
+ INFO  Key commands available:
+
+   r  - reload app(s)
+   d  - open Dev Menu
+   j  - open DevTools
+
+ BUNDLE  ./index.js ░░░░░░░░░░░░░░░░ 0% (0/1)
+ BUNDLE  ./index.js ░░░░░░░░░░░░░░░░ 1% (1/6)
+ BUNDLE  ./index.js ▓▓░░░░░░░░░░░░░░ 16% (20/148)
+ BUNDLE  ./index.js ▓▓░░░░░░░░░░░░░░ 16% (64/268)
+ BUNDLE  ./index.js ▓▓▓░░░░░░░░░░░░░ 20% (164/366)
+ BUNDLE  ./index.js ▓▓▓▓░░░░░░░░░░░░ 25% (241/485)
+ BUNDLE  ./index.js ▓▓▓▓▓░░░░░░░░░░░ 32% (342/602)
+ BUNDLE  ./index.js ▓▓▓▓▓▓░░░░░░░░░░ 43% (437/694)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓░░░░░░░░░ 44% (493/738)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓░░░░░░░ 61% (604/772)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓░░░░░░ 65% (643/836)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓░░░░░░ 65% (719/907)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓░░░░░░ 68% (784/949)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓▓░░░░ 80% (899/1049)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓▓░░░░ 80% (946/1072)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 94% (1057/1088)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 96% (1159/1190)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99% (1214/1216)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99% (1215/1216)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99% (1271/2934)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99% (1456/2934)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99% (1566/2934)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99% (1693/2934)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99% (1750/2934)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99% (1783/2934)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99% (1812/2934)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99% (1827/2934)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99% (2005/2934)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99% (2186/2934)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99% (2379/2934)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99% (2579/2934)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99% (2798/2934)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99% (2953/3028)
+ BUNDLE  ./index.js 
+ ERROR  node_modules\zod\v4\classic\external.js: C:\Users\Sebas\IdeaProjects\TextilFlowMobile\TextilFlowMobile\node_modules\zod\v4\classic\external.js: Export namespace should be first transformed by `@babel/plugin-transform-export-namespace-from`.
+> 1 | export * as core from "../core/index.js";
+    |        ^^^^^^^^^
+  2 | export * from "./schemas.js";
+  3 | export * from "./checks.js";
+  4 | export * from "./errors.js";
+ BUNDLE  ./index.js ░░░░░░░░░░░░░░░░ 0% (0/1)
+ BUNDLE  ./index.js ▓▓▓▓░░░░░░░░░░░░ 30% (434/2371)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 97% (2795/2827)
+ BUNDLE  ./index.js 
+ ERROR  node_modules\zod\v4\classic\external.js: C:\Users\Sebas\IdeaProjects\TextilFlowMobile\TextilFlowMobile\node_modules\zod\v4\classic\external.js: Export namespace should be first transformed by `@babel/plugin-transform-export-namespace-from`.
+> 1 | export * as core from "../core/index.js";
+    |        ^^^^^^^^^
+  2 | export * from "./schemas.js";
+  3 | export * from "./checks.js";
+  4 | export * from "./errors.js";
+ BUNDLE  ./index.js ░░░░░░░░░░░░░░░░ 0% (0/1)
+ BUNDLE  ./index.js ▓▓▓▓▓▓░░░░░░░░░░ 39% (1573/2489)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓░░░░░░ 62% (1973/2489)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 97% (2917/2951)
+ BUNDLE  ./index.js 
+ ERROR  node_modules\zod\v4\classic\external.js: C:\Users\Sebas\IdeaProjects\TextilFlowMobile\TextilFlowMobile\node_modules\zod\v4\classic\external.js: Export namespace should be first transformed by `@babel/plugin-transform-export-namespace-from`.
+> 1 | export * as core from "../core/index.js";
+    |        ^^^^^^^^^
+  2 | export * from "./schemas.js";
+  3 | export * from "./checks.js";
+  4 | export * from "./errors.js";
+ BUNDLE  ./index.js ░░░░░░░░░░░░░░░░ 0% (0/1)
+ BUNDLE  ./index.js ▓▓▓▓░░░░░░░░░░░░ 28% (254/475)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓░░░░░░ 63% (1981/2489)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 97% (2819/2911)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 97% (2951/2989)
+ BUNDLE  ./index.js 
+ ERROR  node_modules\zod\v4\classic\external.js: C:\Users\Sebas\IdeaProjects\TextilFlowMobile\TextilFlowMobile\node_modules\zod\v4\classic\external.js: Export namespace should be first transformed by `@babel/plugin-transform-export-namespace-from`.
+> 1 | export * as core from "../core/index.js";
+    |        ^^^^^^^^^
+  2 | export * from "./schemas.js";
+  3 | export * from "./checks.js";
+  4 | export * from "./errors.js";
+ BUNDLE  ./index.js ░░░░░░░░░░░░░░░░ 0% (0/1)
+ BUNDLE  ./index.js ▓▓░░░░░░░░░░░░░░ 17% (138/331)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░ 90% (2661/2795)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 98% (2987/3017)
+ BUNDLE  ./index.js 
+ ERROR  node_modules\zod\v4\classic\external.js: C:\Users\Sebas\IdeaProjects\TextilFlowMobile\TextilFlowMobile\node_modules\zod\v4\classic\external.js: Export namespace should be first transformed by `@babel/plugin-transform-export-namespace-from`.
+> 1 | export * as core from "../core/index.js";
+    |        ^^^^^^^^^
+  2 | export * from "./schemas.js";
+  3 | export * from "./checks.js";
+  4 | export * from "./errors.js";
